@@ -6,7 +6,7 @@
 ### MinGW 
 -Download link: https://downloads.sourceforge.net/project/mingw/Installer/mingw-get-setup.exe?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fmingw%2Ffiles%2F&ts=1493139800&use_mirror=vorboss
 
-	During instalation make sure to select all of the MinGW options and then 
+	During instalation make sure to select all of options in "Basic setup" and then 
 	click "instalation" tab and from there "apply changes".
 ### GnuWin 
 -Download link: https://downloads.sourceforge.net/project/gnuwin32/make/3.81/make-3.81.exe?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fgnuwin32%2Ffiles%2Fmake%2F3.81%2Fmake-3.81.exe%2Fdownload%3Fuse_mirror%3Dnetcologne%26download%3D&ts=1493141518&use_mirror=kent
