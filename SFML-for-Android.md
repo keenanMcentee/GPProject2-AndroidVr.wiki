@@ -22,7 +22,18 @@ Registration: https://developer.nvidia.com/programs/gamedev/register
 Download: https://developer.nvidia.com/gameworksdownload#?dn=codeworks-for-android-1r6
 	
 	Instalation: Make sure to follow the wizard, it will install Android SDK, Android NDK, Apache Ant, etc.
-	When prompted by anything just leave everything as default and click next.
+        When you come to the screen with options on what to install, make sure to only select:
+            -Android SDK Base
+            -Android Platform Tools
+            -Android Build Tools
+            -Android SDK Platform (From at least 1 android version/API)
+            -Android SDK Support Library
+            -Android SDK Support Repository Library
+            -Android NDK
+            -Java SDK
+            -Apache Ant
+            -Gradle
+            -USB Driver
 	Make sure to make an environmental variable called "ANDROID_NDK" set to "C:/NVPACK/android-ndk-r12b"
 
 ![](http://imgur.com/a/QHALj)
