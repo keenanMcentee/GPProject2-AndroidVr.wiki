@@ -42,7 +42,7 @@ Download: https://developer.nvidia.com/gameworksdownload#?dn=codeworks-for-andro
 * First clone the sfml project using the following git command:
 `git clone https://github.com/SFML/SFML.git SFML`
 * Now go to the cloned directory and inside the "SFML" folder, make a new folder called "build".
-* Inside the "build" folder we want to make another folder called "armeabi".
+* Inside the "build" folder we want to make another folder called "armeabi-v7a".
 * Inside the "armeabi-v7a" folder, open your console in this directory. (hold left-shift and right click, from the menu select "open command window here"
 * Now invoke CMake. Make sure to pass all parameters:
 `cmake -G "MinGW Makefiles" -DANDROID_STL=stlport_shared -DANDROID_STL=c++_shared -DANDROID_ABI=armeabi-v7a -DCMAKE_TOOLCHAIN_FILE=../../cmake/toolchains/android.toolchain.cmake ../..`
