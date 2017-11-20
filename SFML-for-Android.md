@@ -14,7 +14,7 @@
 
         The winuser.h in MinGW is broken with the current build so we need to fix this.
         you can fix this by going to "C:\MinGW\include" and editing the "winuser.h" file.
-        Replace the code in here with the code here [https://pastebin.com/raw/tdATnfWH](https://pastebin.com/raw/tdATnfWH)
+        Replace the code in here with the code here https://pastebin.com/tdATnfWH
 ### GnuWin 
 -Download link: https://downloads.sourceforge.net/project/gnuwin32/make/3.81/make-3.81.exe?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fgnuwin32%2Ffiles%2Fmake%2F3.81%2Fmake-3.81.exe%2Fdownload%3Fuse_mirror%3Dnetcologne%26download%3D&ts=1493141518&use_mirror=kent
 	
