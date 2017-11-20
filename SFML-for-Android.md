@@ -8,6 +8,9 @@
 
 	During instalation make sure to select all of options in "Basic setup" and then 
 	click "instalation" tab and from there "apply changes".
+
+        Make sure to add MinGW to your path environmental variables. You can do this by running the command
+        "set PATH=%PATH%;C:\MinGW\bin" in command prompt.
 ### GnuWin 
 -Download link: https://downloads.sourceforge.net/project/gnuwin32/make/3.81/make-3.81.exe?r=https%3A%2F%2Fsourceforge.net%2Fprojects%2Fgnuwin32%2Ffiles%2Fmake%2F3.81%2Fmake-3.81.exe%2Fdownload%3Fuse_mirror%3Dnetcologne%26download%3D&ts=1493141518&use_mirror=kent
 	
